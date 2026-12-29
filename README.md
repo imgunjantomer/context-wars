@@ -13,7 +13,7 @@ pnpm dev
 # or
 bun dev
 ```
-MEEEEEEEEEEEEEEEEE THIS IS HELL
+MEEEEEEEEEEEEEEEEE THIS IS HEL
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
